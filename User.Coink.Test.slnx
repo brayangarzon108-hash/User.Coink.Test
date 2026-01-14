@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Coink.Core/Coink.Core.csproj" />
+  <Project Path="Coink.DataAccess/Coink.DataAccess.csproj" />
+  <Project Path="Coink.Domain/Coink.Domain.csproj" />
+  <Project Path="User.Coink.Test/User.Coink.Test.csproj" />
+</Solution>

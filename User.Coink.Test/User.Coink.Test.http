@@ -1,0 +1,6 @@
+@User.Coink.Test_HostAddress = http://localhost:5156
+
+GET {{User.Coink.Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
